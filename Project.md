@@ -51,3 +51,6 @@ Project는 독립형(stand alone)이거나 workspace안에 포함될 수 있다.
 
 Xcode scheme을 사용하여 주어진 시간에 활성화(active)되는 대상, build configuration 및 executable configuration를 지정할 수 있다. 
 
+### 자료출처 
+
+https://zeddios.tistory.com/706?category=682196
