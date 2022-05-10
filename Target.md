@@ -84,7 +84,7 @@ Configuration은 하나의 Target에 대하여 다른 버전의 앱을 만들 �
 
 Target은 다른UI로 해외앱을 내고싶다 할때 Target을 쓰는게 일반적이다 (무료/유료 버전의 구분도 비슷한 맥락이다.)
 
-##자료출처
+##자료출처##
 
 https://zeddios.tistory.com/706?category=682196
 
