@@ -76,7 +76,17 @@ Xcode는 이 관계를 발견하고, 자동으로 라이브러리를 먼저 빌�
 
 이 implicit dependency을 대체하는 explicit dependency를 build setting에서 만들면 된다.
 
+## 기타
 
+Target과 Configuration은 목적이 다르다.
+
+Configuration은 하나의 Target에 대하여 다른 버전의 앱을 만들 수 있다는 것이다. (dev, inhouse, produntion)
+
+Target은 다른UI로 해외앱을 내고싶다 할때 Target을 쓰는게 일반적이다 (무료/유료 버전의 구분도 비슷한 맥락이다.)
+
+##자료출처
+
+https://zeddios.tistory.com/706?category=682196
 
 
 
