@@ -42,3 +42,6 @@ NSObject는 Objective-C의 최상위 클래스이기 때문에 상속을 받아�
 
 그리고 Swift의 함수를 호출해보면 로그가 찍히는 것을 확인할 수 있다. 
 
+### 자료 출처 
+
+http://seorenn.blogspot.com/2014/08/objective-c-swift.html
