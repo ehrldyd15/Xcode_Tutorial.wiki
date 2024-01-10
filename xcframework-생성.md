@@ -12,3 +12,11 @@
 -output "./build/NFilterFramework.xcframework"
 
 2~4번 순서대로 입력
+
+# xcframework 생성시 빌드세팅
+
+<img width="803" alt="스크린샷 2024-01-10 오전 9 53 52" src="https://github.com/ehrldyd15/Xcode_Tutorial/assets/46097621/3de958e4-5753-4582-a8d9-357ae782d511">
+
+<img width="787" alt="스크린샷 2024-01-10 오전 9 53 59" src="https://github.com/ehrldyd15/Xcode_Tutorial/assets/46097621/2289538e-8dce-4749-8192-8b3122cb0f9b">
+
+<img width="798" alt="스크린샷 2024-01-10 오전 9 54 02" src="https://github.com/ehrldyd15/Xcode_Tutorial/assets/46097621/f1ff1891-fd38-4336-842e-4991efb3f915">
